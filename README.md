@@ -58,6 +58,7 @@
 
 | 网站 | 主要功能 | 免费限制 | 使用提醒 |
 | :--- | :--- | :--- | :--- |
+| [VPNSmith WireGuard handshake troubleshooting](https://www.vpnsmith.com/en/blog/wireguard-handshake-troubleshooting-2026) | WireGuard 握手故障排查指南和 `wg show` 输出阅读器 | 免费、免账号 | 阅读器在浏览器中分析输出；公开分享前移除 IP 地址和公钥，切勿分享私钥 |
 | [Globalping](https://globalping.io/) | 从全球探针执行 Ping、Traceroute、MTR、DNS、HTTP 测试 | 未登录每小时 250 次、每次最多 50 个探针；免费账号每小时 500 次、最多 500 个探针 | 每个探针都可能消耗一次测试额度；目标应属于自己或已获授权 |
 | [Check-Host](https://check-host.net/) | IP 信息、全球 Ping、HTTP、DNS、TCP/UDP 端口和子网工具 | 网页免费；提供 API；固定配额未公开 | 端口和主机检查属于远端探测，必须确认授权 |
 | [Ping.pe](https://ping.pe/) | 170+ 地点的 Ping、MTR、TCP、DNS、BGP 测试 | 网页免费；API 和频率限制未在首页明确公开 | 远端节点看到的是测试节点到目标的路径，不是本机路径 |
