@@ -102,3 +102,9 @@ python scripts/check_links.py
 - [WEB_SECURITY.md](./WEB_SECURITY.md)
 - [DISCLAIMER.md](./DISCLAIMER.md)
 
+## 许可证
+
+- 代码和链接巡检脚本：MIT，见 [LICENSE](./LICENSE)。
+- Markdown 文档和目录整理内容：CC BY 4.0，见 [LICENSE-DOCS.md](./LICENSE-DOCS.md)。
+- 目录中的网站名称、商标和页面内容归各自网站权利人所有。
+
